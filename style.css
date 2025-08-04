@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+}
+
+.note-content {
+  min-height: 300px;
+  border: none;
+  outline: none;
+  resize: none;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.note-content:focus {
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+.sidebar {
+  transition: all 0.3s ease;
+}
+
+.sidebar-item:hover {
+  background-color: #e2e8f0;
+}
+
+.ai-suggestion {
+  transition: all 0.2s ease;
+}
+
+.ai-suggestion:hover {
+  background-color: #f1f5f9;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 0;
+    overflow: hidden;
+  }
+
+  .sidebar.active {
+    width: 250px;
+  }
+}
